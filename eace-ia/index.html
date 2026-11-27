@@ -759,6 +759,9 @@ async function iniciar(){
     $('pie').innerHTML = '';
     $('pie').append('Respuestas anónimas · Consultas: ');
     $('pie').appendChild(el('a', { href: 'mailto:' + CFG.correoContacto, text: CFG.correoContacto }));
+    var lnkPanel = el('a', { href: '#investigador', title: 'Panel del investigador', style: 'color:inherit;font-size:11px;text-decoration:none;opacity:.4;margin-left:12px' });
+    lnkPanel.innerHTML = '&#9881;';
+    $('pie').appendChild(lnkPanel);
   }
   construirPaginas();
 
